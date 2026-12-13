@@ -9,8 +9,10 @@ what the policy says to approve; and every operator correction becomes an eval c
 guarantees sit at the center: **no approved action runs twice**, and **every change to a process
 is measured by evals**.
 
-> **Status: pre-alpha.** The core, the CLI and the three demos run and pass their evals and
+> **Status: beta.** The core, the CLI and the three demos run and pass their evals and
 > acceptance tests on the local stack.
+
+https://github.com/user-attachments/assets/cd424a54-7574-4c1f-8e91-19b209582096
 
 ## Quick start: run the demos
 
